@@ -31,6 +31,7 @@
 				"ui_char_hugo_vlad" : "Hugo Vlad",
 				"ui_char_jane_doe" : "Jane Doe",
 				"ui_char_ju_fufu" : "Ju Fufu",
+				"ui_char_kafka" : "Kafka",
 				"ui_char_koleda_belobog" : "Koleda Belobog",
 				"ui_char_komano_manato" : "Komano Manato",
 				"ui_char_lighter" : "Lighter",
@@ -49,6 +50,7 @@
 				"ui_char_pyrois" : "Pyrois",
 				"ui_char_qingyi" : "Qingyi",
 				"ui_char_remielle_dan" : "Remielle Dan",
+				"ui_char_robin" : "Robin",
 				"ui_char_roxy_ifrita_pryce" : "Roxy Ifrita Pryce",
 				"ui_char_seed" : "Seed",
 				"ui_char_seth_lowell" : "Seth Lowell",
@@ -58,6 +60,7 @@
 				"ui_char_soldier_11" : "Soldier 11",
 				"ui_char_soukaku" : "Soukaku",
 				"ui_char_starlight_billy_kid" : "Starlight - Billy Kid",
+				"ui_char_sunbringer" : "Sunbringer",
 				"ui_char_sunna" : "Sunna",
 				"ui_char_trigger" : "Trigger",
 				"ui_char_tsukishiro_yanagi" : "Tsukishiro Yanagi",
@@ -127,6 +130,7 @@
 				"ui_char_hugo_vlad" : "Hugo Vlad",
 				"ui_char_jane_doe" : "Jane Doe",
 				"ui_char_ju_fufu" : "Ju Fufu",
+				"ui_char_kafka" : "Kafka",
 				"ui_char_koleda_belobog" : "Koleda Belobog",
 				"ui_char_komano_manato" : "Komano Manato",
 				"ui_char_lighter" : "Lighter",
@@ -145,6 +149,7 @@
 				"ui_char_pyrois" : "Pyrois",
 				"ui_char_qingyi" : "Qingyi",
 				"ui_char_remielle_dan" : "Remielle Dan",
+				"ui_char_robin" : "Robin",
 				"ui_char_roxy_ifrita_pryce" : "Roxy Ifrita Pryce",
 				"ui_char_seed" : "Seed",
 				"ui_char_seth_lowell" : "Seth Lowell",
@@ -154,6 +159,7 @@
 				"ui_char_soldier_11" : "Soldado 11",
 				"ui_char_soukaku" : "Soukaku",
 				"ui_char_starlight_billy_kid" : "Starlight - Billy Kid",
+				"ui_char_sunbringer" : "Dama del Albor",
 				"ui_char_sunna" : "Sunna",
 				"ui_char_trigger" : "Trigger",
 				"ui_char_tsukishiro_yanagi" : "Tsukishiro Yanagi",
@@ -223,6 +229,7 @@
 				"ui_char_hugo_vlad" : "ヒューゴ・ヴラド",
 				"ui_char_jane_doe" : "ジェーン・ドゥ",
 				"ui_char_ju_fufu" : "橘福福",
+				"ui_char_kafka" : "カフカ",
 				"ui_char_koleda_belobog" : "クレタ・ベロボーグ",
 				"ui_char_komano_manato" : "狛野真斗",
 				"ui_char_lighter" : "ライト",
@@ -241,6 +248,7 @@
 				"ui_char_pyrois" : "パイロイス",
 				"ui_char_qingyi" : "青衣",
 				"ui_char_remielle_dan" : "レミエール・ダン",
+				"ui_char_robin" : "ロビン",
 				"ui_char_roxy_ifrita_pryce" : "ロクシー・イフリータ・プライス",
 				"ui_char_seed" : "シード",
 				"ui_char_seth_lowell" : "セス・ローウェル",
@@ -250,6 +258,7 @@
 				"ui_char_soldier_11" : "11号",
 				"ui_char_soukaku" : "蒼角",
 				"ui_char_starlight_billy_kid" : "スターライト・ビリー",
+				"ui_char_sunbringer" : "サンブリンガー",
 				"ui_char_sunna" : "千夏",
 				"ui_char_trigger" : "トリガー",
 				"ui_char_tsukishiro_yanagi" : "月城柳",
@@ -319,6 +328,7 @@
 				"ui_char_hugo_vlad" : "휴고 블라드",
 				"ui_char_jane_doe" : "제인 도",
 				"ui_char_ju_fufu" : "귤복복",
+				"ui_char_kafka" : "카프카",
 				"ui_char_koleda_belobog" : "콜레다 벨로보그",
 				"ui_char_komano_manato" : "코마노 마나토",
 				"ui_char_lighter" : "라이터",
@@ -337,6 +347,7 @@
 				"ui_char_pyrois" : "파이로이스",
 				"ui_char_qingyi" : "청의",
 				"ui_char_remielle_dan" : "레미엘 댄",
+				"ui_char_robin" : "로빈",
 				"ui_char_roxy_ifrita_pryce" : "록시 이프리타 프라이스",
 				"ui_char_seed" : "시드",
 				"ui_char_seth_lowell" : "세스 로웰",
@@ -346,6 +357,7 @@
 				"ui_char_soldier_11" : "11호",
 				"ui_char_soukaku" : "소우카쿠",
 				"ui_char_starlight_billy_kid" : "광휘 재림 - 빌리 키드",
+				"ui_char_sunbringer" : "태양을 가져온 자",
 				"ui_char_sunna" : "순나",
 				"ui_char_trigger" : "트리거",
 				"ui_char_tsukishiro_yanagi" : "츠키시로 야나기",
@@ -415,6 +427,7 @@
 				"ui_char_hugo_vlad" : "雨果·维拉德",
 				"ui_char_jane_doe" : "简·杜",
 				"ui_char_ju_fufu" : "橘福福",
+				"ui_char_kafka" : "卡芙卡",
 				"ui_char_koleda_belobog" : "珂蕾妲·别洛伯格",
 				"ui_char_komano_manato" : "驹乃真人",
 				"ui_char_lighter" : "莱特",
@@ -433,6 +446,7 @@
 				"ui_char_pyrois" : "派洛伊斯",
 				"ui_char_qingyi" : "青衣",
 				"ui_char_remielle_dan" : "蕾米尔·丹",
+				"ui_char_robin" : "知更鸟",
 				"ui_char_roxy_ifrita_pryce" : "洛克茜·伊芙莉塔·普莱斯",
 				"ui_char_seed" : "希德",
 				"ui_char_seth_lowell" : "赛斯·罗威尔",
@@ -442,6 +456,7 @@
 				"ui_char_soldier_11" : "十一号",
 				"ui_char_soukaku" : "苍角",
 				"ui_char_starlight_billy_kid" : "光辉重生·比利小子",
+				"ui_char_sunbringer" : "挽昼",
 				"ui_char_sunna" : "桑娜",
 				"ui_char_trigger" : "扳机",
 				"ui_char_tsukishiro_yanagi" : "月城柳",
@@ -595,6 +610,10 @@
 						"value" : "Ju Fufu"
 					},
 					{
+						"label" : "ui_char_kafka",
+						"value" : "Kafka"
+					},
+					{
 						"label" : "ui_char_koleda_belobog",
 						"value" : "Koleda Belobog"
 					},
@@ -667,6 +686,10 @@
 						"value" : "Remielle Dan"
 					},
 					{
+						"label" : "ui_char_robin",
+						"value" : "Robin"
+					},
+					{
 						"label" : "ui_char_roxy_ifrita_pryce",
 						"value" : "Roxy Ifrita Pryce"
 					},
@@ -701,6 +724,10 @@
 					{
 						"label" : "ui_char_starlight_billy_kid",
 						"value" : "Starlight - Billy Kid"
+					},
+					{
+						"label" : "ui_char_sunbringer",
+						"value" : "Sunbringer"
 					},
 					{
 						"label" : "ui_char_sunna",
@@ -980,7 +1007,7 @@
 	"tags" : [ "Anime" ],
 	"title" : "Zenless Zone Zero: Character Dashboard",
 	"type" : "Web",
-	"version" : 38,
+	"version" : 39,
 	"visibility" : "public",
 	"workshopid" : "3686577945",
 	"workshopurl" : "steam://url/CommunityFilePage/3686577945"

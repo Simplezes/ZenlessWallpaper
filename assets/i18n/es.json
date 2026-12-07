@@ -61,7 +61,10 @@
     "Claret Flint": { "name": "Claret Flint", "nickname": "Claret" },
     "Roxy Ifrita Pryce": { "name": "Roxy Ifrita Pryce", "nickname": "Roxy" },
     "Phoenix Reffaella": { "name": "Phoenix Reffaella", "nickname": "Phoenix" },
-    "Severian Lowell": { "name": "Severian Lowell", "nickname": "Severian" }
+    "Severian Lowell": { "name": "Severian Lowell", "nickname": "Severian" },
+    "Sunbringer": {"name": "Dama del Albor", "nickname": "Dama del Albor"},
+    "Robin": {"name": "Robin", "nickname": "Robin"},
+    "Kafka": {"name": "Kafka", "nickname": "Kafka"}
   },
   "factions": {
     "Phaethon": "Phaethon",
@@ -83,7 +86,9 @@
     "External Strategy Department": "Departamento de Estrategia Externa",
     "Covenant of Dayat": "Pacto de Dayat",
     "Airspace Patrol Department": "Departamento de Patrulla Aérea",
-    "Flint Workshop": "Taller Flint"
+    "Flint Workshop": "Taller Flint",
+    "Roscaelifer": "Roscaelifer",
+    "Unknown Realm": "Reino Desconocido"
   },
   "dossier": {
     "Pyrois": {
@@ -884,6 +889,142 @@
         {"type": "Habilidad Núcleo", "name": "Pasiva Núcleo: Ráfagas sin Fin", "description": "El Daño CRIT de Severian aumenta un 60% y su daño aumenta un 25%. Si hay otro personaje de Viento en el escuadrón, su daño aumenta un 30% adicional. Si Severian usa Ataque Básico: Filo Fugaz justo antes de recibir un ataque enemigo, puede esquivarlo. Si lo esquiva con alguno de los tres primeros golpes de su Ataque Básico, lanza automáticamente Ataque Básico: Vórtice Airado. Si lo esquiva con el 4.º golpe, el Multiplicador de Daño y de Aturdimiento de ese Ataque Básico aumentan hasta los de Ataque Básico: Vórtice Airado. Al entrar al campo, Severian gana 2 cargas de Destello Umbrío. En el Modo Zona de Investigación, este efecto puede activarse una vez cada 180s. Si Severian tiene Destello Umbrío y no es invulnerable, cuando recibe un ataque enemigo que no sea de Control y no logra esquivarlo ni pararlo activamente, consume 1 carga de Destello Umbrío para esquivarlo automáticamente y lanzar Ataque Básico: Vórtice Airado. Destello Umbrío puede acumular hasta 2 cargas. Si Severian gana Destello Umbrío teniendo ya el máximo de cargas, gana 1 carga de Transmisión por Viento y el siguiente Ataque Básico: Filo Fugaz se mejora a Ataque Básico: Vórtice Airado. Esquivar con éxito un ataque enemigo con Ataque Básico: Filo Fugaz, esquivarlo automáticamente con Destello Umbrío o esquivarlo directamente cuentan como Evasión Perfecta. Cada vez que Severian realiza una Evasión Perfecta, gana 1 carga de Transmisión por Viento. Mientras Severian tiene Transmisión por Viento y está en combate, pulsa para cambiarlo al campo y lanzar una Técnica de Entrada al Combate. Severian gana Corriente al acertar a enemigos con ciertas habilidades o al activar una Evasión Perfecta. El Corriente tiene un máximo de 150 puntos. Con 100 puntos de Corriente, mantén pulsado para consumir 100 de Corriente y lanzar Ataque Básico: Caza de Sombras Aerocelestes."}
       ],
       "wEngine": {"name": "Incarcerating Grip"}
+    },
+    "Sunbringer": {
+      "quote": "\"Dama del Albor\"... Un nombre que encarna la esperanza del mundo y la promesa que las tres hicimos de avanzar juntas.",
+      "bio": {
+        "gender": "Femenino",
+        "species": "Ser etéreo (encadenadora)"
+      },
+      "skills": [
+        {
+          "type": "Ataque Básico",
+          "name": "Ataque normal: Cortaespinas",
+          "description": "Pulsa para usarlo. Lindverne ejecuta hasta cuatro movimientos de ataque hacia delante, lo que inflige daño de fulgor de la génesis. Durante el cuarto movimiento de ataque, pulsa repetidamente para seguir ejecutando cortes contra el enemigo. Cuando el ataque pesado al final del cuarto movimiento golpea a un enemigo con cargas de tajo, si la cantidad de deseo ardiente es inferior a la máxima y la Dama del Albor sigue siendo el personaje activo, el ataque consume todas las cargas de tajo del objetivo, hasta un máximo de 3 cargas. Por cada carga de tajo consumida, provoca 1 instancia de mutilación al objetivo, lo que inflige daño de fulgor de la génesis adicional en área. Durante un breve periodo de tiempo durante la ejecución del cuarto movimiento de ataque, el personaje se vuelve invulnerable. Durante el tercer y el cuarto movimiento de ataque, el nivel de resistencia a interrupción aumenta y el daño recibido se reduce en un 40 %."
+        },
+        {
+          "type": "Esquiva",
+          "name": "Evasión: Desmoronamiento de fase",
+          "description": "Pulsa para usarla. Lindverne ejecuta un rápido esprint evasivo. Durante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+        },
+        {
+          "type": "Asistencia",
+          "name": "Apoyo rápido: Auxilio intrépido",
+          "description": "Cuando el personaje activo es lanzado por los aires, pulsa para usarlo. Lindverne ejecuta ataques consecutivos hacia delante, lo que inflige daño de fulgor de la génesis. Tras la ejecución de dicha habilidad, pulsa para enlazar rápidamente el tercer movimiento del ataque normal: Cortaespinas. Durante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+        },
+        {
+          "type": "Ataque Especial",
+          "name": "Técnica especial: Noche en llamas",
+          "description": "Pulsa para usarla. Cambia a Lindverne para que entre en el campo de batalla y ejecute un ataque, lo que inflige daño de fulgor de la génesis."
+        },
+        {
+          "type": "Ataque en Cadena",
+          "name": "Técnica en cadena: «Un sueño para todos»",
+          "description": "Elige el avatar de personaje correspondiente al activar una técnica en cadena para usarla. Lindverne ejecuta un ataque coordinado con Eldreda. Al finalizar la habilidad, Lindverne permanece en el campo de batalla. El ataque inflige daño de fulgor de la génesis. Cuando el ataque pesado golpea a un enemigo con cargas de tajo, si la Dama del Albor es el personaje activo y la cantidad de deseo ardiente es inferior a la máxima, consume todas las cargas de tajo del objetivo, hasta un máximo de 3 cargas. Por cada carga de tajo consumida, provoca 1 instancia de mutilación al objetivo, lo que inflige daño de fulgor de la génesis adicional en área. Durante la ejecución de la habilidad, el personaje se vuelve invulnerable. Cuando Lindverne activa la ventana de la técnica en cadena por Aturdimiento, se la puede seleccionar directamente para usar esta habilidad."
+        },
+        {
+          "type": "Habilidad Núcleo",
+          "name": "Técnica pasiva: Materialización del sueño = Reconstrucción de génesis",
+          "description": "Todo el daño que inflige la Dama del Albor con sus habilidades es daño de afilado, y usa la Defensa como multiplicador de daño de la habilidad. Parte del daño de afilado acumula tajo. Al tener la cantidad máxima de tajo, el enemigo entra en el estado de tajo. Pueden acumularse hasta 3 cargas de tajo. Cuando el ataque pesado de ciertas habilidades de la Dama del Albor golpea a un enemigo en el estado de tajo, si la Dama del Albor es el personaje activo y deseo ardiente no ha alcanzado su límite, se consumen todas las cargas de tajo del objetivo. Al derrotar a un enemigo con tajo, también se consumen todas sus cargas de tajo. Por cada carga de tajo consumida, le provoca 1 instancia de mutilación al objetivo, lo que inflige daño de fulgor de la génesis adicional en área. Al ejecutar un golpe crítico, el daño de afilado no se ve afectado por el bono de Daño Crítico. En su lugar, aplica el bono de daño de laceración. Cuando la Probabilidad de Crítico es superior al 100 % y ya ha ejecutado un golpe crítico, se realiza una comprobación adicional del daño de laceración en función de la Probabilidad de Crítico excedente. Si se activa laceración, se aplica una vez más el bono de daño de laceración. Por cada 1 % de Daño Crítico inicial que tenga la Dama del Albor, su Probabilidad de Crítico inicial aumenta en un 0.35 %. Al entrar en el campo de batalla, la Dama del Albor recupera 60 ptos. de Afiladura. En el modo expedición, este efecto puede activarse un máximo de una vez cada 180 s. Al entrar en combate, la Dama del Albor obtiene el efecto de día eterno. Su Probabilidad de Crítico aumenta en un 40 % y el daño que inflige ignora un 20 % de la Defensa del objetivo. El estado de día eterno dura 20 s. Su duración se pausa mientras Dracaene u otro personaje del equipo sea el agente activo. La Dama del Albor vuelve a obtener el efecto de día eterno al usar cualquier técnica especial EX o el ataque normal: Abanderada - Concentración de hojas. El Aturdimiento infligido por el apoyo defensivo de Dracaene aumenta en un 50 %. Cuando Dracaene bloquea con éxito un ataque enemigo, puede hacer que el atacante acumule una pequeña cantidad de tajo. La tasa de acumulación de tajo del ataque sucesivo de Eldreda y Lindverne aumenta en un 15 %, y el daño que inflige aumenta en un 20 %. Cuando un agente del equipo activa mutilación, la Dama del Albor obtiene 40 ptos. de deseo ardiente por cada carga de tajo eliminada, hasta un máximo de 160 ptos. de deseo ardiente. Al contar con al menos 120 ptos. de deseo ardiente y no tener eslabón de la cadena, mandato del estandarte o núcleos del deseo, puede consumir 120 ptos. de deseo ardiente para ejecutar el ataque normal: Abanderada - Concentración de hojas. Cuando un compañero activa mutilación, se activa un apoyo rápido si la Dama del Albor tiene suficiente deseo ardiente y no posee eslabón de la cadena, mandato del estandarte o núcleos del deseo. Cuando la Dama del Albor entra en el campo de batalla mediante dicho apoyo rápido, consume 120 ptos. de deseo ardiente para ejecutar directamente el ataque normal: Abanderada - Concentración de hojas. Este efecto puede activarse un máximo de una vez cada 3 s. Cuando el ataque normal: Abanderada - Concentración de hojas, la técnica especial EX: Noche en llamas - Caída de la oscuridad eterna, la técnica especial EX: Lámpara prendida - Antorcha del día eterno, la técnica definitiva: «Este camino lo recorremos juntos» o la técnica definitiva: «Este deseo remodelará el mundo» de la Dama del Albor golpean e infligen daño a un enemigo, el objetivo acumula marcas de ascuas. La cantidad de marcas de ascuas es equivalente al 60 % del daño real infligido por la habilidad. El daño de mutilación que inflige cualquier agente del equipo también hace que el objetivo acumule marcas de ascuas en una cantidad equivalente al 40 % del daño real de esa mutilación. Cuando Eldreda golpea a un enemigo con el ataque final de la técnica especial EX: Lámpara prendida - Antorcha del día eterno o de la técnica definitiva: «Este deseo remodelará el mundo», puede eliminar todas las marcas de ascuas del objetivo y provocar explosión de las ascuas que le resta directamente una cantidad equivalente de PV. Cuando el ataque de la Dama del Albor golpea a un enemigo normal o de élite, o si el ataque pesado de su técnica especial EX, técnica en cadena o técnica definitiva: «Este camino lo recorremos juntos» golpea a un jefe, derrota al objetivo de inmediato si la cantidad de marcas de ascuas es igual o superior a sus PV restantes."
+        }
+      ],
+      "wEngine": {
+        "name": "Miraje draconiano",
+        "baseStat": "DEF base 30-446",
+        "advancedStat": "DEF 19.2%-48%",
+        "passiveName": "Hálito calcinador",
+        "passiveEffect": "La Probabilidad de Crítico aumenta en un 20 %. Cuando el portador ejecuta una técnica especial EX o entra en combate, el daño ígneo que inflige aumenta en un 20 % y su daño de afilado ígneo aumenta en un 10 % durante 25 s. La duración se reinicia con cada activación."
+      }
+    },
+    "Robin": {
+      "quote": "No temas al escenario. Intenta sentirlo. Primero cuenta tu respiración: uno, dos, tres... ¿Te sientes un poco mejor ahora?",
+      "bio": {
+        "gender": "Femenino"
+      },
+      "skills": [
+        {
+          "type": "Ataque Básico",
+          "name": "Ataque normal: Legato gentil",
+          "description": "Pulsa para usarlo. Ejecuta hasta tres movimientos de ataque hacia delante, lo que inflige daño etéreo."
+        },
+        {
+          "type": "Esquiva",
+          "name": "Evasión: Balanceo rítmico",
+          "description": "Pulsa para usarla. Ejecuta un rápido esprint evasivo. Al ejecutar la habilidad, la agente se vuelve invulnerable."
+        },
+        {
+          "type": "Asistencia",
+          "name": "Apoyo rápido: Entrada de último minuto",
+          "description": "Pulsa para usarlo cuando el personaje activo sea lanzado por los aires. Ejecuta un ataque contra los enemigos de enfrente, infligiendo daño etéreo. Durante su ejecución, la agente se vuelve invulnerable."
+        },
+        {
+          "type": "Ataque Especial",
+          "name": "Técnica especial: Que el mundo cante conmigo",
+          "description": "Pulsa para usarla. También se ejecuta automáticamente si Robin pasa a ser un personaje no activo, pero permanece en el campo de batalla tras ejecutar la técnica de entrada al combate: Momento de astrobrillo, la técnica definitiva: Concierto estelar, la técnica en cadena: Tempo estruendoso o el ataque sucesivo: Ayuda deslumbrante. Salta muy alto en el aire y libera una explosión de energía a su alrededor, lo que inflige daño etéreo. Al ejecutar la habilidad manualmente, activa el apoyo rápido del siguiente personaje. Tras la ejecución de la habilidad, si Robin pasa a ser un personaje no activo, o si la habilidad se ejecuta automáticamente, Robin entra en el estado de concierto entre bastidores durante 80 s. La duración se reinicia con cada activación. Además, otorga a todos los personajes del equipo un escudo armónico equivalente a un 2 % de sus PV máx. iniciales durante 15 s. Cuando Robin está en el estado de concierto entre bastidores, solo puede entrar manualmente al campo de batalla mediante la técnica de entrada al combate: Momento de astrobrillo, la técnica en cadena: Tempo estruendoso, el contraataque auxiliar: Armonía incesante o un bloqueo en cadena. Al entrar en el campo de batalla, sale del estado de concierto entre bastidores. Durante el estado de concierto entre bastidores, todos los personajes del equipo obtienen el efecto de aria protectora. Durante la duración de este efecto, la Defensa aumenta. Si los PV máx. iniciales de Robin son superiores a 16 000 ptos., por cada 1000 PV adicionales, la Defensa aumenta en 80, hasta un máximo de 800 ptos. Este efecto se mantiene durante 15 s después de que Robin salga del estado de concierto entre bastidores. El aumento de la Defensa alcanza su valor máximo cuando los PV máx. iniciales de Robin alcanzan los 26 000 ptos. Al ejecutar la habilidad manualmente, el nivel de resistencia a interrupción aumenta durante su ejecución y el daño recibido disminuye en un 40 %. Durante la ejecución automática de la habilidad, el personaje se vuelve invulnerable."
+        },
+        {
+          "type": "Ataque en Cadena",
+          "name": "Técnica en cadena: Tempo estruendoso",
+          "description": "Elige el avatar de personaje al ejecutar una técnica en cadena para usarla. Dispara hacia delante una poderosa onda sonora, lo que inflige una gran cantidad de daño etéreo. Tras la ejecución de la habilidad, activa un apoyo rápido del siguiente personaje. Tras la ejecución de la habilidad, si Robin pasa a ser un personaje no activo, ejecuta automáticamente la técnica especial: Que el mundo cante conmigo y se vuelve invulnerable durante la duración de la ejecución. Durante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+        },
+        {
+          "type": "Habilidad Núcleo",
+          "name": "Técnica pasiva: Resonancia polifónica",
+          "description": "Al ejecutar ciertas habilidades, Robin otorga a todos los personajes del equipo un escudo armónico en función de sus PV máx. iniciales durante 15 s. Si un personaje recibe un escudo armónico de forma repetida, el escudo se acumula y su duración se extiende hasta un máximo de 60 s. La cantidad total del escudo no puede superar el 12 % de los PV máx. iniciales de Robin. La cantidad y la duración del escudo armónico de cada personaje se calculan por separado. Cada vez que un personaje del equipo recibe un escudo armónico, entra en el estado de aria conmovedora, y el daño que inflige aumenta en un 20 % durante 20 s. La duración se reinicia con cada activación. Tras ejecutar la técnica especial: Que el mundo cante conmigo, activa un apoyo rápido. Tras la ejecución de la habilidad, si Robin deja de ser el personaje activo actual, Robin entra en el estado de concierto entre bastidores durante 80 s. En este estado, no puede entrar al campo mediante un cambio normal. En el estado de concierto entre bastidores, todos los personajes del equipo obtienen el efecto de aria protectora y, cuando otro personaje activo del equipo golpea a un enemigo con un ataque, Robin ejecuta una réplica y obtiene astrobrillo. Puede tener hasta un máximo de 160 ptos. de astrobrillo. Cuando la cantidad de astrobrillo es igual o superior a 120 ptos., desbloquea el cambio normal. Si está en combate, Robin puede ejecutar la técnica de entrada al combate: Momento de astrobrillo mediante un cambio normal, lo que consume 120 ptos. de astrobrillo, y sale del estado de concierto entre bastidores. Al ejecutar la técnica de entrada al combate: Momento de astrobrillo, la técnica definitiva: Concierto estelar, el contraataque auxiliar: Armonía incesante o el bloqueo en cadena, obtiene 1 pto. de ritmo acentuado. Puede tener hasta un máximo de 1 pto. de ritmo acentuado. Al entrar en el estado de concierto entre bastidores, si Robin tiene ritmo acentuado, consume 1 pto. de ritmo acentuado para hacer que el efecto de aumento de la Defensa que otorga el estado de aria protectora y su límite máximo aumenten en un 25 % adicional. Tras ejecutar la técnica de entrada al combate: Momento de astrobrillo, la técnica definitiva: Concierto estelar, la técnica en cadena: Tempo estruendoso o el ataque sucesivo: Ayuda deslumbrante, activa un apoyo rápido. Tras la ejecución de la habilidad, si Robin deja de ser el personaje activo actual, permanece automáticamente en el campo de batalla y ejecuta la técnica especial: Que el mundo cante conmigo. Tras ejecutar un ataque sucesivo después de un bloqueo en cadena exitoso, si Robin no es el personaje activo, ejecuta automáticamente la técnica especial: Que el mundo cante conmigo. Cuando Robin o el personaje en el campo de batalla está a punto de recibir la técnica de control de ciertos enemigos, pulsa para cambiar al siguiente personaje. La prioridad de que Robin ejecute un contraataque auxiliar disminuye. Cuando otro personaje del equipo ejecuta un contraataque auxiliar y contrarresta la técnica de control del enemigo, Robin ejecuta el ataque sucesivo: Cadencia perfecta desde fuera del campo de batalla. Cada vez que un personaje del equipo provoca mutilación, Robin recupera una cantidad fija de 15 ptos. de Energía."
+        }
+      ],
+      "wEngine": {
+        "name": "Astraria iridiscente",
+        "baseStat": "ATQ base 48-713",
+        "advancedStat": "PV 12%-30%",
+        "passiveName": "Gran nocturno",
+        "passiveEffect": "El valor de los escudos que otorga el portador aumenta en un 15 %. Cuando el portador otorga un escudo, el daño de laceración de todos los personajes del equipo aumenta en un 15 % durante 20 s. La duración se extiende con cada activación, hasta un máximo de 30 s. Este efecto solo puede aplicarse una vez por todo el equipo. Cuando el portador ejecuta una réplica, el daño infligido por todo el equipo aumenta en un 8.5 % durante 20 s. Pueden acumularse hasta 2 cargas. La duración se reinicia con cada activación. Este efecto solo puede aplicarse una vez por todo el equipo."
+      }
+    },
+    "Kafka": {
+      "quote": "El pasado y el futuro, este lugar y otros mundos; todos son tan parecidos... Es tal y como aparecía en el \"guion\".",
+      "bio": {
+        "gender": "Femenino"
+      },
+      "skills": [
+        {
+          "type": "Ataque Básico",
+          "name": "Ataque normal: Tortura",
+          "description": "Pulsa para usarlo. Ejecuta hasta cuatro movimientos de ataque hacia delante, lo que inflige daño eléctrico. Cuando el último ataque del cuarto movimiento golpea a un enemigo afectado por Anomalía de Atributo, activa 1 instancia de pico de tensión, lo que inflige daño equivalente al 1 % del daño original del efecto de disfunción y daño adicional equivalente al 230 % de la Maestría de Anomalía de Kafka. Durante el tercer y el cuarto movimiento de ataque, el nivel de resistencia a interrupción aumenta."
+        },
+        {
+          "type": "Esquiva",
+          "name": "Evasión: Persecución sombría",
+          "description": "Pulsa para usarla. Ejecuta un rápido esprint evasivo. Al ejecutar la habilidad, la agente se vuelve invulnerable."
+        },
+        {
+          "type": "Asistencia",
+          "name": "Apoyo rápido: Caricia",
+          "description": "Cuando el personaje activo es lanzado por los aires, pulsa para usarlo. Ejecuta un rápido corte hacia delante, lo que inflige daño eléctrico. Durante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+        },
+        {
+          "type": "Ataque Especial",
+          "name": "Técnica especial: Cacería nocturna",
+          "description": "Pulsa para usarla. Ejecuta un corte hacia delante, lo que inflige daño eléctrico. Durante la ejecución de la habilidad, su nivel de resistencia a interrupción aumenta."
+        },
+        {
+          "type": "Ataque en Cadena",
+          "name": "Técnica en cadena: Concierto del claro de luna",
+          "description": "Elige el avatar de personaje correspondiente al activar una técnica en cadena para usarla. Ejecuta varios ataques hacia delante, lo que inflige una gran cantidad de daño eléctrico. Durante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+        },
+        {
+          "type": "Habilidad Núcleo",
+          "name": "Técnica pasiva: Sonata concluyente",
+          "description": "La Maestría de Anomalía de Kafka aumenta en 90 ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de recital improvisado. La cantidad máxima de recital improvisado es de 120 ptos. Cuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de pico de tensión, lo que inflige daño equivalente al 3 % del daño original del efecto de disfunción y daño adicional equivalente al 460 % de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo. Todo el daño infligido por Kafka con pico de tensión se considera daño de disfunción. Al activar pico de tensión, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de disfunción de cada rebote se reduce en un 50 % respecto al daño anterior. Cuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del 35 % adicional. Si el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el 135 %, se usa una tasa del 135 % para calcular dicho daño de disfunción."
+        }
+      ],
+      "wEngine": {
+        "name": "Réquiem arácnido",
+        "baseStat": "ATQ base 48-713",
+        "advancedStat": "Regen. de Energía 24%-60%",
+        "passiveName": "Un millar de hilos de seda",
+        "passiveEffect": "Cuando el portador inflige daño eléctrico con una técnica especial EX, su Maestría de Anomalía aumenta en 30 ptos. durante 30 s. Pueden acumularse hasta 3 cargas. La duración de cada carga es independiente. Esta habilidad puede activarse un máximo de una vez. Al tener 3 cargas de este efecto, el daño infligido por el portador aumenta en un 35 %, y el daño de disfunción aumenta en un 15 %."
+      }
     }
   }
 }

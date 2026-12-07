@@ -3734,5 +3734,177 @@
       "specialty": "Attack",
       "attribute": "Wind"
     }
+  },
+  "Sunbringer": {
+    "quote": "'Sunbringer'... That name carries the world's hope, and the promise the three of us made while standing side by side.",
+    "bio": {
+      "gender": "Female",
+      "height": "176cm / 155cm / 140cm",
+      "birthday": "March 20th",
+      "species": "Ethereal (Enchainer)",
+      "namecard": "Sunbringers' Namecard Sharing a Moment With You",
+      "releaseDate": "December 2, 2026",
+      "voice": {
+        "en": "Erica Lindbeck",
+        "ja": "Ōhara Sayaka ( 大原 さやか )",
+        "zh": "Zhang Ruoyu ( 张若瑜 )",
+        "ko": "So Yeon ( 소연 )"
+      }
+    },
+    "skills": [
+      {
+        "type": "Basic Attack",
+        "name": "Basic Attack: Thornbreak",
+        "description": "Press to activate: Lindverne launches up to 4 attacks forward, dealing Genesis Flare DMG. During the 4th attack, repeatedly press to continue slashing the enemy. When the finishing heavy attack of the 4th attack hits an enemy with Gash, if Wishfire has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of Maim on the target, dealing additional area Genesis Flare DMG. Character is invulnerable for a brief period upon performing the 4th attack. During the 3rd and 4th attacks, Anti-Interrupt Level is increased, and DMG taken is reduced by 40%."
+      },
+      {
+        "type": "Dodge",
+        "name": "Dodge: Phase Collapse",
+        "description": "Press to activate: Lindverne performs a quick dash dodge. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Assist",
+        "name": "Quick Assist: Fearless Aid",
+        "description": "When the active character is launched, press to activate: Lindverne launches a series of attacks forward, dealing Genesis Flare DMG. After using this skill, press to quickly chain directly into the 3rd attack of Basic Attack: Thornbreak. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Special Attack",
+        "name": "Special Attack: Nightburn",
+        "description": "Press to activate: Switch to Lindverne and launch an attack, dealing Genesis Flare DMG."
+      },
+      {
+        "type": "Chain Attack",
+        "name": "Chain Attack: \"A Dream for All\"",
+        "description": "When a Chain Attack is triggered, select the character to activate: Lindverne launches an attack, assisted by Eldreda, dealing Genesis Flare DMG. Lindverne remains on the field afterward. When the heavy attack hits an enemy with Gash, if Wishfire has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of Maim on the target, dealing additional area Genesis Flare DMG. Character is invulnerable while using this skill. When Lindverne triggers a Stun Chain Attack window, Lindverne can be selected to activate this skill."
+      },
+      {
+        "type": "Core Skill",
+        "name": "Core Passive: Dream Manifestation = Genesis Reconstruction",
+        "description": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers Gash state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and Wishfire has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of Maim on the target, dealing additional area Genesis Flare DMG. When a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the Laceration DMG bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the Laceration DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%. Upon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s. Upon entering combat, Sunbringer gains the Eternal Day effect, increasing CRIT Rate by 40% and ignoring 20% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades. Daze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%. When any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no Chain Teeth, Flag Order, or Wishcore, 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades. When another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s. When Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates Embermark, with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of Emberburst, directly reducing the target's HP by an equivalent amount. When Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed."
+      }
+    ],
+    "wEngine": {
+      "name": "Dragonfire Mirage",
+      "rarity": "S",
+      "specialty": "Armorer",
+      "attribute": "Fire",
+      "baseStat": "Base DEF 30-446",
+      "advancedStat": "DEF 19.2%-48%",
+      "passiveName": "Scorching Breath",
+      "passiveEffect": "CRIT Rate increases by 20%. When the equipper activates an EX Special Attack or enters combat, their Fire DMG increases by 20% and their Fire Sharp DMG increases by 10% for 25s. Repeated triggers reset the duration.",
+      "icon": "WEngine_Dragonfire_Mirage.webp"
+    }
+  },
+  "Robin": {
+    "quote": "Don't be afraid of the stage — try to feel it instead. Start by counting your breaths. One, two, three... Feeling any better?",
+    "bio": {
+      "gender": "Female",
+      "namecard": "Robin's Namecard Birds and the Sky",
+      "releaseDate": "December 2, 2026",
+      "voice": {
+        "en": "Alice Himora",
+        "ja": "Nazuka Kaori ( 名塚 佳織 )",
+        "zh": "Qian Chen ( 钱琛 )",
+        "ko": "Shin On-yu ( 신온유 )"
+      }
+    },
+    "skills": [
+      {
+        "type": "Basic Attack",
+        "name": "Basic Attack: Gentle Notes",
+        "description": "Press to activate: Performs up to three attacks forward, dealing Ether DMG."
+      },
+      {
+        "type": "Dodge",
+        "name": "Dodge: Sway to the Music",
+        "description": "Press to activate: A quick dash dodge. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Assist",
+        "name": "Quick Assist: Last-Minute Entrance",
+        "description": "When the active character is launched, press to activate: Attack enemies in front, dealing Ether DMG. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Special Attack",
+        "name": "Special Attack: All Voices Sing With Me",
+        "description": "Press to activate, or automatically activates while remaining on the field when Robin is switched out and is no longer the active Agent after using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid: Leaps high into the air before unleashing an energy blast around herself, dealing Ether DMG. Manually activating this skill triggers the next character's Quick Assist. If Robin is switched out and is no longer the active Agent after using this skill, or if the skill activates automatically, Robin enters the Backstage Concerto state for 80s. Repeated triggers reset the duration. All squad members also gain Harmonic Shield equal to 2% of Robin's Max initial HP for 15s. While Robin is in the Backstage Concerto state, she can only be actively switched in through Entry Skill: Moment of Starglow, Chain Attack: Booming Beat, Counter Assist: Neverending Harmony, or a Chain Parry. She exits the Backstage Concerto state upon switching in. While Backstage Concerto is active, all squad members gain the Guardian Aria effect, increasing their DEF. When Robin's initial Max HP exceeds 16,000, every additional 1,000 HP increases DEF by 80, up to a maximum of 800. This effect persists for 15s after Robin exits the Backstage Concerto state. The DEF bonus reaches its maximum when Robin's Max initial HP reaches 26,000. Anti-Interrupt Level is increased, and DMG taken is reduced by 40% when this skill is activated manually. Character is invulnerable when this skill activates automatically."
+      },
+      {
+        "type": "Chain Attack",
+        "name": "Chain Attack: Booming Beat",
+        "description": "When a Chain Attack is triggered, select the character to activate: Fires a powerful sound wave forward, dealing massive Ether DMG. After using this skill, the next character's Quick Assist is triggered. After using this skill, if Robin is switched out and is no longer the active Agent, she automatically uses Special Attack: All Voices Sing With Me and is invulnerable for the duration. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Core Skill",
+        "name": "Core Passive: Polyphonic Resonance",
+        "description": "When Robin uses certain skills, she grants all squad members varying amounts of Harmonic Shield based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently. Whenever a squad member gains Harmonic Shield, they enter the Rousing Aria state, increasing their DMG by 20% for 20s. Repeated triggers reset the duration. Using Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the Backstage Concerto state for 80s, during which she cannot be actively switched in through normal character switching. While in Backstage Concerto, all squad members gain the Guardian Aria effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains Starglow. Up to 160 points of Starglow can be held. When Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state. Using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 Accent Beat. A maximum of 1 Accent Beat can be held. When entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%. After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me. After using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character. When this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing the button to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field. Each time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+      }
+    ],
+    "wEngine": {
+      "name": "Iridescent Starsong",
+      "rarity": "S",
+      "specialty": "Defense",
+      "attribute": "Ether",
+      "baseStat": "Base ATK 48-713",
+      "advancedStat": "HP 12%-30%",
+      "passiveName": "Grand Nocturne",
+      "passiveEffect": "Shield granted by the equipper is increased by 15%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 15% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 8.5% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad.",
+      "icon": "WEngine_Iridescent_Starsong.webp"
+    }
+  },
+  "Kafka": {
+    "quote": "The past and the future, this world and the beyond, are all so alike. Just as the 'script' foretold.",
+    "bio": {
+      "gender": "Female",
+      "voice": {
+        "en": "Cheryl Texiera",
+        "ja": "Ito Shizuka ( 伊藤静 )",
+        "zh": "Xu Hui ( 徐慧 )",
+        "ko": "Sa Moon-young ( 사문영 )"
+      }
+    },
+    "skills": [
+      {
+        "type": "Basic Attack",
+        "name": "Basic Attack: Torture",
+        "description": "Press to activate: Launches up to 4 attacks forward, dealing Electric DMG. When the final hit of the 4th attack hits an enemy affected by an Attribute Anomaly, it triggers 1 instance of Lightning Surge, dealing DMG equal to 1% of the original Disorder DMG, plus additional DMG equal to 230% of Kafka's Anomaly Proficiency. Anti-Interrupt Level is increased during the 3rd and 4th attacks."
+      },
+      {
+        "type": "Dodge",
+        "name": "Dodge: Shadow Pursuit",
+        "description": "Press to activate: A quick dash dodge. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Assist",
+        "name": "Quick Assist: Caress",
+        "description": "When the active character is launched, press to activate: Performs a quick slashing attack forward, dealing Electric DMG. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Special Attack",
+        "name": "Special Attack: Nocturne Hunt",
+        "description": "Press to activate: Performs a forward slash, dealing Electric DMG. Anti-Interrupt level is increased while using this skill."
+      },
+      {
+        "type": "Chain Attack",
+        "name": "Chain Attack: Moonlight Concerto",
+        "description": "When a Chain Attack is triggered, select the character to activate: Launches multiple attacks forward, dealing massive Electric DMG. Character is invulnerable while using this skill."
+      },
+      {
+        "type": "Core Skill",
+        "name": "Core Passive: Terminating Sonata",
+        "description": "Kafka's Anomaly Proficiency increases by 90. Using EX Special Attack: Nocturne Hunt - Recitative or EX Special Attack: Nocturne Hunt - Aria grants 15 Improvised Performance, up to a maximum of 120 points of Improvised Performance. When an enemy affected by an Attribute Anomaly attacks, Lightning Surge triggers once, dealing DMG equal to 3% of the original Disorder DMG, plus additional DMG equal to 460% of Kafka's Anomaly Proficiency. This effect can trigger once per enemy every 10s. All DMG dealt by Kafka's Lightning Surge is considered Disorder DMG. When Lightning Surge triggers, the DMG dealt is recorded and bounces to nearby enemies up to 3 times, with each bounce dealing Disorder DMG reduced by 50% compared to the previous hit. When any squad member deals Disorder DMG to an enemy that is not Stunned, the DMG calculation includes an additional 35% special Stun DMG Multiplier. If the target is already Stunned and its Stun DMG Multiplier is no higher than 135%, the Stun DMG Multiplier for this instance of Disorder DMG is treated as 135%."
+      }
+    ],
+    "wEngine": {
+      "name": "Requiem Araneae",
+      "rarity": "S",
+      "specialty": "Anomaly",
+      "attribute": "Electric",
+      "baseStat": "Base ATK 48-713",
+      "advancedStat": "Energy Regen 24%-60%",
+      "passiveName": "A Thousand Silken Threads",
+      "passiveEffect": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by 35%, and Disorder DMG increases by 15%.",
+      "icon": "WEngine_Requiem_Araneae.webp"
+    }
   }
 }

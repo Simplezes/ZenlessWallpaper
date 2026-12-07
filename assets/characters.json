@@ -602,6 +602,37 @@
                 "rarity": 4,
                 "quote": "Milady, you said everything was going according to plan... I assume 'getting lost' is also a part of that plan, too."
             }
+        },
+        "Roscaelifer": {
+            "Sunbringer": {
+                "dark": "rgb(57, 83, 172)",
+                "light": "rgb(42, 61, 126)",
+                "attribute": "Fire",
+                "specialty": "Armorer",
+                "damageType": "Slash",
+                "rarity": 4,
+                "quote": "'Sunbringer'... That name carries the world's hope, and the promise the three of us made while standing side by side."
+            }
+        },
+        "Unknown Realm": {
+            "Robin": {
+                "dark": "rgb(179, 172, 241)",
+                "light": "rgb(132, 126, 177)",
+                "attribute": "Ether",
+                "specialty": "Defense",
+                "damageType": "Strike",
+                "rarity": 4,
+                "quote": "Don't be afraid of the stage — try to feel it instead. Start by counting your breaths. One, two, three... Feeling any better?"
+            },
+            "Kafka": {
+                "dark": "rgb(223, 38, 124)",
+                "light": "rgb(164, 28, 91)",
+                "attribute": "Electric",
+                "specialty": "Anomaly",
+                "damageType": "Slash",
+                "rarity": 4,
+                "quote": "The past and the future, this world and the beyond, are all so alike. Just as the 'script' foretold."
+            }
         }
     }
 }
